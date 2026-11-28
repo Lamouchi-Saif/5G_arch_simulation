@@ -1,0 +1,18 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*secret*
+*credentials*
+
+# Runtime output and packet captures
+*.log
+*.pcap
+*.pcapng
+captures/
+logs/
+
+# Local editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
