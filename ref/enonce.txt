@@ -1,0 +1,51 @@
+Projet de TP Réseaux large bande 2:  L'infrastructure s'appuie sur l'écosystème open-source suivant :
+
+1. Cœur de réseau : Free5GC (le plan de contrôle et le plan utilisateur).
+
+2. Accès Radio (RAN) : UERANSIM (simulateur de gNodeB et d'équipements UEs) et OpenAirInterface (OAI) pour des tests avancés ou avec du matériel SDR.
+
+3. Orchestration et Déploiement : Docker, Docker Compose (YAML) et Kubernetes pour la gestion des conteneurs.
+
+4. Données et Supervision : MongoDB (gestion des profils abonnés) et Grafana (monitoring des performances).
+
+5. Développement : Langage Go et documentation technique/tutoriels.
+
+Travail Demandé
+
+En mode projet et de manière autonome, vous allez réaliser les étapes principales suivantes :
+
+1. Conception de l'architecture : Définir et configurer un environnement conteneurisé cohérent pour l'ensemble des fonctions du 5GC (AMF, SMF, UPF, etc.).
+
+2. Intégration RAN-Cœur : Connecter le simulateur UERANSIM au réseau cœur pour simuler l'enregistrement d'équipements utilisateurs.
+
+3. Tests et Génération de trafic : Établir des sessions de données, analyser les flux de signalisation (Wireshark) et valider la connectivité de bout en bout.
+
+4. Supervision : Mettre en place des tableaux de bord sur Grafana pour surveiller la charge et la santé du réseau.
+
+Documentation utile: 
+Le fichier 5G_ch5.pdf et Projet de TP Réseaux large bande 2:  L'infrastructure s'appuie sur l'écosystème open-source suivant :
+
+1. Cœur de réseau : Free5GC (le plan de contrôle et le plan utilisateur).
+
+2. Accès Radio (RAN) : UERANSIM (simulateur de gNodeB et d'équipements UEs) et OpenAirInterface (OAI) pour des tests avancés ou avec du matériel SDR.
+
+3. Orchestration et Déploiement : Docker, Docker Compose (YAML) et Kubernetes pour la gestion des conteneurs.
+
+4. Données et Supervision : MongoDB (gestion des profils abonnés) et Grafana (monitoring des performances).
+
+5. Développement : Langage Go et documentation technique/tutoriels.
+
+Travail Demandé
+
+En mode projet et de manière autonome, vous allez réaliser les étapes principales suivantes :
+
+1. Conception de l'architecture : Définir et configurer un environnement conteneurisé cohérent pour l'ensemble des fonctions du 5GC (AMF, SMF, UPF, etc.).
+
+2. Intégration RAN-Cœur : Connecter le simulateur UERANSIM au réseau cœur pour simuler l'enregistrement d'équipements utilisateurs.
+
+3. Tests et Génération de trafic : Établir des sessions de données, analyser les flux de signalisation (Wireshark) et valider la connectivité de bout en bout.
+
+4. Supervision : Mettre en place des tableaux de bord sur Grafana pour surveiller la charge et la santé du réseau.
+
+Documentation utile: 
+Le fichier 5G_ch5.pdf et 5G_ch5.md  disponibles dans ce dossier
